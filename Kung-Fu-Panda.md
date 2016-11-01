@@ -1,0 +1,2 @@
+# Kung Fu Panda 
+Este es un _**proyecto beta**_ con la finalidad de probar el FrameWork ED-GRID de [Escuela.Digital](https://escuela.digital/edgrid). Sin embargo en un futuro quizás lo _**borre**_ porque mi intensión es de aprendizaje de igual forma con _**GitHub.**_
